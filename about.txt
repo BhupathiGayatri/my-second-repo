@@ -1,0 +1,5 @@
+my name is B.Gayatri
+
+I am from BCA.B
+GitHub is a web-based platform for version control and collaboration on software development projects. 
+It allows developers to host and manage their code, collaborate with others, and track changes to their projects.
